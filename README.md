@@ -24,3 +24,18 @@ Este foi um **trabalho em dupla**. Eu, Ivan Nunes Salvador, fui responsável por
 ## Observação
 
 O arquivo `.pbix` do dashboard e dados pessoais não são publicados neste repositório.
+
+## Prévia do dashboard
+
+![Página inicial](dashboard-inicial.png)
+
+*Página inicial*
+
+![Abstenção e gênero](dashboard-abstencao-genero.png)
+
+*Abstenção e gênero*
+
+![Eleitorado jovem](dashboard-eleitorado-jovem.png)
+
+*Eleitorado jovem*
+
